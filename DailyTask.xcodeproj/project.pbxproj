@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		A10001 /* MyLittleWorldApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20002 /* MyLittleWorldApp.swift */; };
+		A10001 /* DailyTaskApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20002 /* DailyTaskApp.swift */; };
 		A10002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20003 /* ContentView.swift */; };
 		A10003 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20004 /* Assets.xcassets */; };
 		A10010 /* TimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20010 /* TimerView.swift */; };
@@ -22,8 +22,8 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		A20001 /* MyLittleWorld.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyLittleWorld.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		A20002 /* MyLittleWorldApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyLittleWorldApp.swift; sourceTree = "<group>"; };
+		A20001 /* DailyTask.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DailyTask.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20002 /* DailyTaskApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyTaskApp.swift; sourceTree = "<group>"; };
 		A20003 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		A20004 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A20005 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
@@ -53,7 +53,7 @@
 		A40001 = {
 			isa = PBXGroup;
 			children = (
-				A40003 /* MyLittleWorld */,
+				A40003 /* DailyTask */,
 				A40002 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -61,15 +61,15 @@
 		A40002 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				A20001 /* MyLittleWorld.app */,
+				A20001 /* DailyTask.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		A40003 /* MyLittleWorld */ = {
+		A40003 /* DailyTask */ = {
 			isa = PBXGroup;
 			children = (
-				A20002 /* MyLittleWorldApp.swift */,
+				A20002 /* DailyTaskApp.swift */,
 				A20003 /* ContentView.swift */,
 				A20004 /* Assets.xcassets */,
 				A20051 /* Info.plist */,
@@ -78,7 +78,7 @@
 				A40050 /* Models */,
 				A40004 /* Preview Content */,
 			);
-			path = MyLittleWorld;
+			path = DailyTask;
 			sourceTree = "<group>";
 		};
 		A40004 /* Preview Content */ = {
@@ -114,9 +114,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		A50001 /* MyLittleWorld */ = {
+		A50001 /* DailyTask */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = A90001 /* Build configuration list for PBXNativeTarget "MyLittleWorld" */;
+			buildConfigurationList = A90001 /* Build configuration list for PBXNativeTarget "DailyTask" */;
 			buildPhases = (
 				A30002 /* Sources */,
 				A30001 /* Frameworks */,
@@ -126,9 +126,9 @@
 			);
 			dependencies = (
 			);
-			name = MyLittleWorld;
-			productName = MyLittleWorld;
-			productReference = A20001 /* MyLittleWorld.app */;
+			name = DailyTask;
+			productName = DailyTask;
+			productReference = A20001 /* DailyTask.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -146,7 +146,7 @@
 					};
 				};
 			};
-			buildConfigurationList = A90002 /* Build configuration list for PBXProject "MyLittleWorld" */;
+			buildConfigurationList = A90002 /* Build configuration list for PBXProject "DailyTask" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = "en-US";
 			hasScannedForEncodings = 0;
@@ -162,7 +162,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				A50001 /* MyLittleWorld */,
+				A50001 /* DailyTask */,
 			);
 		};
 /* End PBXProject section */
@@ -184,7 +184,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A10001 /* MyLittleWorldApp.swift in Sources */,
+				A10001 /* DailyTaskApp.swift in Sources */,
 				A10002 /* ContentView.swift in Sources */,
 				A10010 /* TimerView.swift in Sources */,
 				A10011 /* TodoView.swift in Sources */,
@@ -315,9 +315,9 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
-				INFOPLIST_FILE = MyLittleWorld/Info.plist;
+				INFOPLIST_FILE = DailyTask/Info.plist;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.xiaoqi.MyLittleWorld;
+				PRODUCT_BUNDLE_IDENTIFIER = com.xiaoqi.DailyTask;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -333,9 +333,9 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
-				INFOPLIST_FILE = MyLittleWorld/Info.plist;
+				INFOPLIST_FILE = DailyTask/Info.plist;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.xiaoqi.MyLittleWorld;
+				PRODUCT_BUNDLE_IDENTIFIER = com.xiaoqi.DailyTask;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -346,7 +346,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		A90001 /* Build configuration list for PBXNativeTarget "MyLittleWorld" */ = {
+		A90001 /* Build configuration list for PBXNativeTarget "DailyTask" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A70003 /* Debug */,
@@ -355,7 +355,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		A90002 /* Build configuration list for PBXProject "MyLittleWorld" */ = {
+		A90002 /* Build configuration list for PBXProject "DailyTask" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A70001 /* Debug */,
